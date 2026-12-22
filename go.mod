@@ -13,7 +13,7 @@ require (
 	github.com/echocat/slf4g/native v1.9.1
 	github.com/google/uuid v1.6.0
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.0
 	github.com/pires/go-proxyproto v0.16.0
 	github.com/prometheus/client_golang v1.25.0
 	golang.org/x/net v0.65.0
