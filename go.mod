@@ -5,7 +5,7 @@ go 1.27.0
 replace github.com/CAFxX/httpcompression => github.com/echocat/go-httpcompression v0.0.10
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/CAFxX/httpcompression v0.0.10
 	github.com/alecthomas/kingpin/v2 v2.4.0
 	github.com/echocat/slf4g v1.9.1
